@@ -5,7 +5,11 @@ export const siteConfig = {
   description:
     "Dịch vụ đặt xe ghép chuyến, bao xe và thuê xe máy tự lái tại Đà Nẵng – Quảng Nam. Đội xe VinFast VF6, quản lý chuyến đi minh bạch.",
   hotline: "0235 356 7567",
+  hotlineDisplay: "0235.356.7567",
   hotlineTel: "+842353567567",
+  hotlineHours: "(24/7)",
+  zaloUrl: "https://zalo.me/842353567567",
+  zaloHours: "(7h30 - 22h00)",
   email: "hotline@vugiataxi.vn",
   address:
     "Khu vực Đà Nẵng – Tam Kỳ, Quảng Nam, Việt Nam",

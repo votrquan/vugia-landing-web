@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
+import { OnlineSupport } from "@/components/online-support";
 import { siteConfig } from "@/lib/site-config";
 import { brandAssets } from "@/lib/images";
 
@@ -45,6 +46,7 @@ export default function RootLayout({
     <html lang="vi" className={`${geistSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-slate-900">
         {children}
+        <OnlineSupport />
       </body>
     </html>
   );
