@@ -1,41 +1,58 @@
-/** Ảnh placeholder từ Unsplash — thay bằng ảnh thật của doanh nghiệp khi sẵn sàng */
+/** Ảnh thật Vũ Gia Taxi — nguồn: public/images/vugia-picture */
+const vugia = "/images/vugia-picture" as const;
+
+export const vugiaPictures = {
+  /** Xe VF5 có decal Vũ Gia trên đường — hero chính */
+  heroDriving: `${vugia}/hero-driving.jpg`,
+  /** Toàn cảnh đội xe tại khu tưởng niệm — hero / phủ sóng */
+  heroFleetMemorial: `${vugia}/hero-fleet-memorial.jpg`,
+  /** Mặt trước xe taxi VF5 */
+  carVf5Taxi: `${vugia}/car-vf5-taxi.jpg`,
+  /** Đội xe gồm xe 4 chỗ + xe 7 chỗ */
+  fleetWithVan: `${vugia}/fleet-with-van.jpg`,
+  /** Flycam đội xe VinFast */
+  fleetAerial: `${vugia}/fleet-aerial.jpg`,
+  /** Lễ khai trương đội xe + tài xế */
+  fleetCeremony: `${vugia}/fleet-ceremony.jpg`,
+  /** Hàng xe VF5 đồng bộ */
+  fleetRow: `${vugia}/fleet-row.jpg`,
+  /** Đội ngũ tài xế tập thể */
+  teamDrivers: `${vugia}/team-drivers.jpg`,
+  /** Đội ngũ tại đài tưởng niệm */
+  teamMonument: `${vugia}/team-monument.jpg`,
+  /** Lễ bàn giao — backdrop Hội An */
+  handoverHoiAn: `${vugia}/handover-hoi-an.jpg`,
+  /** Lễ bàn giao VinFast rộng */
+  handoverWide: `${vugia}/handover-wide.jpg`,
+  /** Xe mới tại Hiệp hội Doanh nghiệp Quảng Nam */
+  fleetParking: `${vugia}/fleet-parking.jpg`,
+} as const;
+
 export const stockImages = {
-  heroElectric: "/images/vf6-hero.png",
-  heroCity:
-    "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1920&q=85&auto=format&fit=crop",
-  heroRoad:
-    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=85&auto=format&fit=crop",
-  serviceCarpool: "/images/app-home.png",
-  serviceCar: "/car-vugia.png",
-  serviceVan: "/images/vf6-hero.png",
+  heroElectric: vugiaPictures.heroDriving,
+  heroCity: vugiaPictures.teamDrivers,
+  heroRoad: vugiaPictures.heroFleetMemorial,
+  serviceCarpool: vugiaPictures.fleetCeremony,
+  serviceCar: vugiaPictures.fleetRow,
+  serviceVan: vugiaPictures.fleetWithVan,
   serviceBike: "/images/app-motorbike.png",
-  routeCoast:
-    "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80&auto=format&fit=crop",
-  routeCity:
-    "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1200&q=80&auto=format&fit=crop",
-  promoDriver:
-    "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=1400&q=80&auto=format&fit=crop",
-  promoFleet:
-    "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1400&q=80&auto=format&fit=crop",
-  journey1:
-    "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=80&auto=format&fit=crop",
-  journey2:
-    "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80&auto=format&fit=crop",
-  journey3:
-    "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&q=80&auto=format&fit=crop",
-  journey4:
-    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&q=80&auto=format&fit=crop",
-  coverage:
-    "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80&auto=format&fit=crop",
-  appBg:
-    "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&q=80&auto=format&fit=crop",
+  routeCoast: vugiaPictures.handoverHoiAn,
+  routeCity: vugiaPictures.teamMonument,
+  promoDriver: vugiaPictures.teamDrivers,
+  promoFleet: vugiaPictures.fleetAerial,
+  journey1: vugiaPictures.fleetAerial,
+  journey2: vugiaPictures.fleetCeremony,
+  journey3: vugiaPictures.carVf5Taxi,
+  journey4: vugiaPictures.teamMonument,
+  coverage: vugiaPictures.heroFleetMemorial,
+  appBg: vugiaPictures.handoverWide,
 } as const;
 
 export const brandAssets = {
   logo: "/vugia-logo.png",
   logoJpeg: "/vugia-logo.jpeg",
   favicon: "/vugia-logo.ico",
-  car: "/car-vugia.png",
+  car: vugiaPictures.carVf5Taxi,
 } as const;
 
 export const localImages = {

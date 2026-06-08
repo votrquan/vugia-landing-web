@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ScrollReveal } from "@/components/scroll-reveal";
-import { brandAssets, stockImages } from "@/lib/images";
+import { stockImages, vugiaPictures } from "@/lib/images";
 
 type PromoBannerProps = {
   reverse?: boolean;
@@ -82,8 +82,7 @@ export function PromoBannerGroup() {
         subtitle="Xe VinFast thương hiệu cam — an toàn, hiện đại, phù hợp bao xe riêng tư tại miền Trung."
         cta="Tìm hiểu bao xe"
         href="#dich-vu"
-        image={brandAssets.car}
-        carImage
+        image={vugiaPictures.fleetParking}
       />
       <PromoBanner
         reverse

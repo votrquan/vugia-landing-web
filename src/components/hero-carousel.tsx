@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
-import { brandAssets, stockImages } from "@/lib/images";
+import { brandAssets, stockImages, vugiaPictures } from "@/lib/images";
 
 type Slide = {
   src: string;
@@ -30,13 +30,12 @@ const slides: Slide[] = [
     cta: "Trải nghiệm ngay",
   },
   {
-    src: brandAssets.car,
-    alt: "Xe điện Vũ Gia Taxi",
+    src: vugiaPictures.fleetParking,
+    alt: "Đội xe điện Vũ Gia Taxi",
     title: "Đội xe",
     highlight: "Vũ Gia",
     subtitle: "Xe điện VinFast, thương hiệu cam trên từng chuyến — bao xe cao cấp, lịch minh bạch.",
     cta: "Đặt bao xe",
-    carSlide: true,
   },
   {
     src: stockImages.heroRoad,
