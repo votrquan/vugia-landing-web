@@ -47,10 +47,7 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <Link
-                href="/chinh-sach-bao-mat"
-                className="hover:text-[#FF6B00]"
-              >
+              <Link href="/privacy-policy" className="hover:text-[#FF6B00]">
                 Chính sách bảo mật
               </Link>
             </li>

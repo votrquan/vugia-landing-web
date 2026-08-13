@@ -14,6 +14,8 @@ export const siteConfig = {
   address:
     "Khu vực Đà Nẵng – Tam Kỳ, Quảng Nam, Việt Nam",
   companyLegalName: "Công ty TNHH Vũ Gia Taxi",
+  websiteUrl: "https://www.vugiataxi.com",
+  privacyPolicyUrl: "https://www.vugiataxi.com/privacy-policy",
   appVersion: "1.0.0",
   routes: [
     { id: "dn-tk", from: "Đà Nẵng", to: "Tam Kỳ", priceFrom: "100.000đ" },

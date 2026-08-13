@@ -12,8 +12,9 @@ export default function TermsPage() {
 
       <h2>1. Chấp nhận điều khoản</h2>
       <p>
-        Khi truy cập website và gửi yêu cầu đặt xe / thuê xe, bạn đồng ý với
-        các điều khoản dưới đây và chính sách bảo mật của {siteConfig.name}.
+        Khi truy cập website / ứng dụng và gửi yêu cầu đặt xe / thuê xe, bạn
+        đồng ý với các điều khoản dưới đây và{" "}
+        <a href="/privacy-policy">chính sách bảo mật</a> của {siteConfig.name}.
       </p>
 
       <h2>2. Dịch vụ</h2>

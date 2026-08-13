@@ -8,7 +8,8 @@ Website chính thức cho **vugiataxi**: đặt xe, thuê xe, tư vấn qua số
 - Form **Đặt xe** / **Thuê xe** với SĐT, tuyến, giờ khởi hành
 - API `POST /api/leads` lưu yêu cầu vào `data/leads.json`
 - Webhook tuỳ chọn (`LEADS_WEBHOOK_URL`) để đồng bộ **Vũ Gia Admin**
-- Trang pháp lý: Chính sách bảo mật, Điều khoản, Liên hệ (phù hợp đăng ký website doanh nghiệp / Apple)
+- Trang pháp lý: `/privacy-policy` (App Store), Điều khoản, Liên hệ
+- URL khai báo App Store: `https://www.vugiataxi.com/privacy-policy`
 
 ## Chạy local
 
