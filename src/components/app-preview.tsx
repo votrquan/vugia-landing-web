@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { localImages, stockImages } from "@/lib/images";
+import { siteConfig } from "@/lib/site-config";
 
 export function AppPreview() {
   return (
@@ -44,7 +45,7 @@ export function AppPreview() {
               </li>
               <li className="flex gap-2">
                 <span className="font-bold text-[#FF6B00]">•</span>
-                Hotline 02353567567
+                Hotline {siteConfig.hotlineDisplay}
               </li>
             </ul>
           </ScrollReveal>

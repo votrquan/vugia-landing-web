@@ -31,7 +31,7 @@ const slides: Slide[] = [
   },
   {
     src: vugiaPictures.fleetParking,
-    alt: "Đội xe điện Vũ Gia Taxi",
+    alt: "Đội xe điện Taxi VũGia",
     title: "Đội xe",
     highlight: "Vũ Gia",
     subtitle: "Xe điện VinFast, thương hiệu cam trên từng chuyến — bao xe cao cấp, lịch minh bạch.",

@@ -42,7 +42,7 @@ export default function ContactPage() {
         <div className="flex gap-4 rounded-2xl border border-slate-100 bg-slate-50 p-5">
           <MapPin className="h-6 w-6 shrink-0 text-[#FF6B00]" />
           <div>
-            <p className="font-semibold text-slate-900">Khu vực hoạt động</p>
+            <p className="font-semibold text-slate-900">Địa chỉ</p>
             <p className="text-slate-600">{siteConfig.address}</p>
           </div>
         </div>

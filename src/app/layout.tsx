@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: [
-    "Vũ Gia Taxi",
+    "Taxi VũGia",
     "vugiataxi",
     "đặt xe Đà Nẵng Tam Kỳ",
     "thuê xe máy",

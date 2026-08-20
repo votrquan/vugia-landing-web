@@ -1,5 +1,10 @@
 import { NextResponse } from "next/server";
-import { forwardToWebhook, saveLead, type LeadPayload } from "@/lib/leads";
+import {
+  forwardToBackend,
+  forwardToWebhook,
+  saveLead,
+  type LeadPayload,
+} from "@/lib/leads";
 import { leadSchema } from "@/lib/validators";
 
 export async function POST(request: Request) {
@@ -19,7 +24,30 @@ export async function POST(request: Request) {
       source: "web-landing",
     };
 
+    // Ưu tiên tạo PENDING trên hệ thống quản lý (không cần đăng nhập).
+    const backend = await forwardToBackend(payload);
+    if (!backend.ok) {
+      // Fallback local file nếu backend chưa cấu hình / down — vẫn ghi nhận trên web.
+      console.error("Backend consultation failed:", backend.message);
+      const hasApiBase = Boolean(
+        (process.env.VUIGA_API_BASE_URL || process.env.LEADS_API_BASE_URL || "").trim(),
+      );
+      if (hasApiBase) {
+        return NextResponse.json(
+          {
+            error:
+              backend.message ||
+              "Không gửi được yêu cầu tới hệ thống quản lý. Vui lòng gọi hotline.",
+          },
+          { status: 502 },
+        );
+      }
+    }
+
     const lead = await saveLead(payload);
+    if (backend.requestId) {
+      lead.requestId = backend.requestId;
+    }
 
     try {
       await forwardToWebhook(lead);
@@ -32,6 +60,7 @@ export async function POST(request: Request) {
       message:
         "Đã ghi nhận yêu cầu. Nhân viên Vũ Gia sẽ gọi tư vấn trong thời gian sớm nhất.",
       id: lead.id,
+      requestId: backend.requestId ?? null,
     });
   } catch {
     return NextResponse.json(

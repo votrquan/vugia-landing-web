@@ -1,6 +1,6 @@
 # Vũ Gia Taxi – Landing Page
 
-Website chính thức cho **vugiataxi**: đặt xe, thuê xe, tư vấn qua số điện thoại. Giao diện tham khảo [Green SM](https://www.greensm.com/vn-vi), tối giản cho doanh nghiệp vận tải.
+Website chính thức cho **vugiataxi**: đặt xe, thuê xe, tư vấn qua số điện thoại. Giao diện tối giản cho doanh nghiệp vận tải.
 
 ## Tính năng
 

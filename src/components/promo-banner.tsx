@@ -87,7 +87,7 @@ export function PromoBannerGroup() {
       <PromoBanner
         reverse
         title="Đặt vugiataxi ngay qua Website"
-        subtitle="Giống trải nghiệm Green SM: đặt online, tổng đài gọi tư vấn, theo dõi trên app và hệ thống quản lý."
+        subtitle="Đặt online, tổng đài gọi tư vấn, theo dõi trên app và hệ thống quản lý Vũ Gia."
         cta="Đặt xe trên web"
         href="#dat-xe"
         image={stockImages.promoDriver}

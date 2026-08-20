@@ -40,10 +40,6 @@ export const stockImages = {
   routeCity: vugiaPictures.teamMonument,
   promoDriver: vugiaPictures.teamDrivers,
   promoFleet: vugiaPictures.fleetAerial,
-  journey1: vugiaPictures.fleetAerial,
-  journey2: vugiaPictures.fleetCeremony,
-  journey3: vugiaPictures.carVf5Taxi,
-  journey4: vugiaPictures.teamMonument,
   coverage: vugiaPictures.heroFleetMemorial,
   appBg: vugiaPictures.handoverWide,
 } as const;

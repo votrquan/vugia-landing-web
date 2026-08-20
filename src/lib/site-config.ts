@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Vũ Gia Taxi",
+  name: "Taxi VũGia",
   brand: "vugiataxi",
   tagline: "Di chuyển xanh – Uy tín – An toàn",
   description:
@@ -12,8 +12,8 @@ export const siteConfig = {
   zaloHours: "(7h30 - 22h00)",
   email: "hotline@vugiataxi.vn",
   address:
-    "Khu vực Đà Nẵng – Tam Kỳ, Quảng Nam, Việt Nam",
-  companyLegalName: "Công ty TNHH Vũ Gia Taxi",
+    "47-49 Đinh Liệt, Phường Bàn Thạch, Thành phố Đà Nẵng",
+  companyLegalName: "Công ty TNHH Dịch vụ Tổng hợp Vũ Gia Phát",
   websiteUrl: "https://www.vugiataxi.com",
   privacyPolicyUrl: "https://www.vugiataxi.com/privacy-policy",
   appVersion: "1.0.0",

@@ -5,7 +5,6 @@ import { CoverageSection } from "@/components/coverage-section";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { HeroCarousel } from "@/components/hero-carousel";
-import { JourneySection } from "@/components/journey-section";
 import { PromoBannerGroup } from "@/components/promo-banner";
 import { RoutesSection } from "@/components/routes-section";
 import { ServicesSection } from "@/components/services-section";
@@ -18,12 +17,11 @@ export default function HomePage() {
       <main>
         <HeroCarousel />
         <StatsSection />
+        <BookingSection />
         <ServicesSection />
         <PromoBannerGroup />
         <RoutesSection />
-        <JourneySection />
         <CoverageSection />
-        <BookingSection />
         <AppDownloadSection />
         <AppPreview />
       </main>
